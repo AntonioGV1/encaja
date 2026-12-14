@@ -18,7 +18,7 @@ function path(e){const p=new Path2D(),c=[[0,0],[cw,0],[cw,ch],[0,ch]];p.moveTo(0
 
 function dims(){const a=img.width/img.height,ca=Math.max(.5,Math.min(2.2,a));
  rows=Math.max(2,Math.round(Math.sqrt(target/ca)));cols=Math.max(2,Math.ceil(target/rows));
- document.querySelectorAll('[data-n]').forEach(b=>{const t=+b.dataset.n,r=Math.max(2,Math.round(Math.sqrt(t/ca))),n=r*Math.max(2,Math.ceil(t/r));b.textContent=n+(t===128?' piezas':'')});
+ document.querySelectorAll('[data-n]').forEach(b=>{const t=+b.dataset.n,r=Math.max(2,Math.round(Math.sqrt(t/ca))),n=r*Math.max(2,Math.ceil(t/r));b.textContent=n});
  BW=Math.sqrt(720000*ca);BH=BW/ca;cw=BW/cols;ch=BH/rows}
 
 function cut(){
